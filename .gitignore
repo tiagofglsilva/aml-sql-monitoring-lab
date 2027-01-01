@@ -1,0 +1,14 @@
+﻿# Local SQLite database (regenerate with generate_aml_db.py)
+*.db
+*.db-journal
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# VS Code & OS metadata
+.vscode/
+.DS_Store
+Thumbs.db
